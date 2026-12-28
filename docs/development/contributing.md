@@ -46,3 +46,5 @@ The renderer is sandboxed, uses context isolation, and has Node integration disa
 See [`AGENTS.md`](../../AGENTS.md) for repository structure, coding conventions, testing expectations, Electron security rules, and contribution guidance.
 
 Return to [development documentation](README.md).
+
+AI is welcome, see [AI_POLICY.md](../../AI_POLICY.md).

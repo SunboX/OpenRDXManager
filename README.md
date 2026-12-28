@@ -6,6 +6,10 @@
 <h2 align="center">Your OpenRDX dock, in one place.</h2>
 
 <p align="center">
+  <a href="AI_POLICY.md"><img src="https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen" alt="AI-assisted PRs welcome"></a>
+</p>
+
+<p align="center">
   <img src="docs/assets/screenshots/status.png" alt="OpenRDXManager dashboard showing a dock and cartridge with demonstration data" width="1000">
 </p>
 
